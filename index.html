@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mahsa Khoshnoodi</title>
-<meta name="description" content="Mahsa Khoshnoodi, PhD student at Georgetown University working on diagnostic frameworks for vision-language model failure: perception, grounding, and reasoning.">
+<meta name="description" content="Mahsa Khoshnoodi, PhD student at Georgetown University working on controllable video generation, world models, and vision-language models.">
 <meta name="author" content="Mahsa Khoshnoodi">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://arenaa.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mahsa Khoshnoodi">
-<meta property="og:description" content="PhD student at Georgetown University working on diagnostic frameworks for vision-language model failure: perception, grounding, and reasoning.">
+<meta property="og:description" content="PhD student at Georgetown University working on controllable video generation, world models, and vision-language models.">
 <meta property="og:url" content="https://arenaa.github.io/">
 <meta property="og:image" content="https://arenaa.github.io/assets/img/profile_pic.jpg">
 <meta property="og:site_name" content="Mahsa Khoshnoodi">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Mahsa Khoshnoodi">
-<meta name="twitter:description" content="PhD student at Georgetown University working on diagnostic frameworks for vision-language model failure: perception, grounding, and reasoning.">
+<meta name="twitter:description" content="PhD student at Georgetown University working on controllable video generation, world models, and vision-language models.">
 <meta name="twitter:image" content="https://arenaa.github.io/assets/img/profile_pic.jpg">
 <script type="application/ld+json">
 {
@@ -69,6 +69,7 @@
   --stage-1: #6E8CA8;
   --stage-2: #3D6B9E;
   --stage-3: #1E3A5F;
+  --stage-4: #0F2440;
 
   --serif: 'EB Garamond', Georgia, serif;
   --sans: 'Instrument Sans', system-ui, sans-serif;
@@ -97,6 +98,7 @@ html[data-theme="dark"] {
   --stage-1: #5B7897;
   --stage-2: #7FA8D4;
   --stage-3: #A9CBEC;
+  --stage-4: #CFE2F5;
 
   --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 10px 30px rgba(0,0,0,0.35);
 }
@@ -312,7 +314,7 @@ section { margin-top: 4.5rem; }
 .ladder-intro b { color: var(--ink); font-weight: 600; }
 .ladder {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 0;
   border: 1px solid var(--line);
   border-radius: 10px;
@@ -325,7 +327,8 @@ section { margin-top: 4.5rem; }
   border-right: 1px solid var(--line);
   transition: background 0.2s ease, transform 0.2s ease;
 }
-.stage:last-child { border-right: none; }
+.stage:nth-child(2n) { border-right: none; }
+.stage:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
 .stage:hover { background: var(--paper); }
 .stage-num {
   font-family: var(--mono);
@@ -339,6 +342,7 @@ section { margin-top: 4.5rem; }
 .stage:nth-child(1) .stage-bar { background: var(--stage-1); }
 .stage:nth-child(2) .stage-bar { background: var(--stage-2); }
 .stage:nth-child(3) .stage-bar { background: var(--stage-3); }
+.stage:nth-child(4) .stage-bar { background: var(--stage-4, var(--stage-3)); }
 .stage h3 {
   font-family: var(--serif);
   font-size: 1.35rem;
@@ -608,6 +612,8 @@ footer p {
   .ladder { grid-template-columns: 1fr; }
   .stage { border-right: none; border-bottom: 1px solid var(--line); }
   .stage:last-child { border-bottom: none; }
+  .stage { border-right: none; border-bottom: 1px solid var(--line); }
+  .stage:last-child { border-bottom: none; }
   .research-item { grid-template-columns: 1fr; gap: 0.5rem; }
   .pub-item.has-thumb { grid-template-columns: 1fr; gap: 0.9rem; }
   .pub-thumb { max-width: 360px; }
@@ -635,6 +641,7 @@ footer p {
     <li><a href="#research">Research</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#news">News</a></li>
+    <li><a href="projects.html">Projects</a></li>
     <li><a href="notes.html">Notes</a></li>
     <li>
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
@@ -654,13 +661,13 @@ footer p {
     <h1>Mahsa Khoshnoodi</h1>
     <div class="hero-role">PhD Student, Computer Science · Georgetown University</div>
     <p class="hero-thesis">
-      I work on multimodal AI, studying how models <b>see</b> and <b>reason</b> about the world, and building the tools that reveal when that understanding is real.
+      I work on <b>controllable video generation</b>, <b>world models</b>, and <b>vision-language models</b>: finding where generative and multimodal models fail, and using that signal to control and teach them.
     </p>
     <div class="hero-affil">
       GUCV Lab · Advised by <a href="https://gufaculty360.georgetown.edu/s/contact/0031Q00002cJxDQQA0/sarah-bargal" target="_blank" rel="noopener">Prof. Sarah Adel Bargal</a>, mentored by <a href="https://michaelsaxon.github.io/" target="_blank" rel="noopener">Dr. Michael Saxon</a>.
     </div>
     <p class="hero-bio">
-      I study <strong>where and why vision-language and video models fail</strong>. I build <strong>diagnostic benchmarks and interpretability probes</strong> that locate each failure at one of three levels: <strong>perception</strong> (did the model see it?), <strong>grounding</strong> (did it link what it saw to the question?), or <strong>reasoning</strong> (did it combine the evidence correctly?). For example, video LLMs internally encode repetition counts they then fail to report.
+      I build <strong>diagnostic benchmarks and interpretability probes</strong> that show where a model fails: in <strong>perception</strong>, <strong>grounding</strong>, or <strong>reasoning</strong>. For example, video LLMs internally encode repetition counts they then fail to report. I then use those findings to steer generation: <strong>CountSteer</strong> guides a video diffusion model to produce a requested number of action repetitions, and <strong>WorldTutor</strong> uses a world model as a teacher for video LLMs.
     </p>
 
     <div class="hero-contact">
@@ -690,7 +697,7 @@ footer p {
 <!-- RESEARCH -->
 <section id="research" class="reveal">
   <div class="section-title">Research</div>
-  <p class="ladder-intro">I study where multimodal models fail and why, across models that <b>see</b>, models that <b>watch</b>, and models that <b>generate and act</b>.</p>
+  <p class="ladder-intro">I study where multimodal models fail and why, across models that <b>see</b>, <b>watch</b>, <b>generate</b>, and <b>predict the world</b>.</p>
   <div class="ladder">
     <div class="stage">
       <div class="stage-num"><span class="stage-bar"></span>IMAGES</div>
@@ -705,10 +712,16 @@ footer p {
       <p>Video LLMs encode how many times an action repeats but fail to report it. Across 42K clips, a linear probe on the final layer counts better than the model's own answer.</p>
     </div>
     <div class="stage">
-      <div class="stage-num"><span class="stage-bar"></span>GENERATION &amp; ACTION</div>
-      <h3>Video Generation and Embodied Agents</h3>
-      <p class="q">Ongoing</p>
-      <p>Steering video generation models to produce a requested number of repetitions, and comparing vision-language-action policies with world action models on long-horizon manipulation.</p>
+      <div class="stage-num"><span class="stage-bar"></span>GENERATION</div>
+      <h3>Controllable Video Generation</h3>
+      <p class="q">CountSteer <span style="font-style:normal;font-size:0.8rem;">(ongoing)</span></p>
+      <p>Text-to-video models often get the number of action repetitions wrong. CountSteer guides Wan2.2 during denoising, with no retraining, so the generated video shows the requested count.</p>
+    </div>
+    <div class="stage">
+      <div class="stage-num"><span class="stage-bar"></span>WORLD MODELS</div>
+      <h3>World Models as Teachers</h3>
+      <p class="q">WorldTutor <span style="font-style:normal;font-size:0.8rem;">(ongoing)</span></p>
+      <p>Video LLMs struggle with speed and direction, while world models trained to predict the future capture them. In WorldTutor, a video LLM describes what happens next, and a frozen world model (V-JEPA 2) grades how well that description predicts the real future. That grade is the RL reward.</p>
     </div>
   </div>
 </section>
@@ -718,6 +731,26 @@ footer p {
   <div class="section-title">Selected publications</div>
 
   <div class="pub-list">
+
+    <div class="pub-item has-thumb">
+      <a class="pub-thumb" href="https://t2iscorescore.github.io/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="assets/img/project9.png" alt="T2IScoreScore example images ordered by faithfulness" decoding="async">
+      </a>
+      <div class="pub-body">
+        <div class="pub-header">
+          <span class="venue-tag neurips">NeurIPS 2024</span>
+          <span class="spotlight-tag">Spotlight, top 5%</span>
+        </div>
+        <div class="pub-title"><a href="https://arxiv.org/abs/2404.04251" target="_blank" rel="noopener">Who Evaluates the Evaluations? Objectively Scoring Text-to-Image Prompt Coherence Metrics with T2IScoreScore (TS2)</a></div>
+        <div class="pub-authors">Michael Saxon*, Fatima Jahara*, <strong>Mahsa Khoshnoodi</strong>*, Yujie Lu, Aditya Sharma, William Yang Wang<span class="equal-contrib">* Equal contribution (co-first authors)</span></div>
+        <div class="pub-venue">NeurIPS 2024</div>
+        <div class="pub-desc">A meta-evaluation benchmark that scores text-to-image faithfulness metrics by how well they rank progressively corrupted image sets.</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2404.04251" target="_blank" rel="noopener" class="pub-link">Paper</a>
+          <a href="https://t2iscorescore.github.io/" target="_blank" rel="noopener" class="pub-link">Project Page</a>
+        </div>
+      </div>
+    </div>
 
     <div class="pub-item has-thumb">
       <a class="pub-thumb" href="https://arenaa.github.io/RepProbe-webpage/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
@@ -759,16 +792,16 @@ footer p {
 
     <div class="pub-item has-thumb">
       <a class="pub-thumb" href="https://arenaa.github.io/prove/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="assets/img/prove.png" alt="Original images beside PROVE regenerations from recovered prompts" decoding="async">
+        <img src="assets/img/prove.png" alt="Original images beside PROVE regenerations from discovered prompts" decoding="async">
       </a>
       <div class="pub-body">
         <div class="pub-header">
           <span class="venue-tag arxiv">Preprint 2026</span>
         </div>
-        <div class="pub-title"><a href="https://arxiv.org/abs/2608.13671" target="_blank" rel="noopener">PROVE: Training-Free Prompt Recovery using Verifiable Evidence</a></div>
+        <div class="pub-title"><a href="https://arxiv.org/abs/2608.13671" target="_blank" rel="noopener">PROVE: Training-Free Prompt Discovery from Visual Evidence</a></div>
         <div class="pub-authors">Rupayan Mallick, <strong>Mahsa Khoshnoodi</strong>, Sarah Adel Bargal</div>
         <div class="pub-venue">Preprint, 2026</div>
-        <div class="pub-desc">A training-free, black-box prompt inversion method that recovers prompts by composing scene claims the image can verify, rather than optimizing tokens.</div>
+        <div class="pub-desc">A training-free, black-box method that discovers the prompt behind an image by composing scene claims the image can verify, rather than optimizing tokens.</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2608.13671" target="_blank" rel="noopener" class="pub-link">Paper</a>
           <a href="https://arenaa.github.io/prove/" target="_blank" rel="noopener" class="pub-link">Project Page</a>
@@ -803,7 +836,7 @@ footer p {
           <span class="venue-tag semeval">SemEval 2026</span>
         </div>
         <div class="pub-title"><a href="https://aclanthology.org/2026.semeval-1.342/" target="_blank" rel="noopener">GUNLP at SemEval-2026 Task 10: Emotion-Aware Multi-Task Learning for Conspiracy Detection</a></div>
-        <div class="pub-authors"><strong>Mahsa Khoshnoodi</strong>*, Rojin Ziaei*, Nazli Goharian<span class="equal-contrib">* Equal contribution</span></div>
+        <div class="pub-authors">Rojin Ziaei*, <strong>Mahsa Khoshnoodi</strong>*, Nazli Goharian<span class="equal-contrib">* Equal contribution</span></div>
         <div class="pub-venue">SemEval 2026</div>
         <div class="pub-desc">A multi-task system that jointly models emotion and conspiracy detection, motivated by the link between affective language and conspiratorial framing.</div>
         <div class="pub-links">
@@ -831,26 +864,6 @@ footer p {
     </div>
 
     <div class="pub-item has-thumb">
-      <a class="pub-thumb" href="https://t2iscorescore.github.io/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="assets/img/project9.png" alt="T2IScoreScore example images ordered by faithfulness" decoding="async">
-      </a>
-      <div class="pub-body">
-        <div class="pub-header">
-          <span class="venue-tag neurips">NeurIPS 2024</span>
-          <span class="spotlight-tag">Spotlight, top 5%</span>
-        </div>
-        <div class="pub-title"><a href="https://arxiv.org/abs/2404.04251" target="_blank" rel="noopener">Who Evaluates the Evaluations? Objectively Scoring Text-to-Image Prompt Coherence Metrics with T2IScoreScore (TS2)</a></div>
-        <div class="pub-authors">Michael Saxon*, Fatima Jahara*, <strong>Mahsa Khoshnoodi</strong>*, Yujie Lu, Aditya Sharma, William Yang Wang<span class="equal-contrib">* Equal contribution (co-first authors)</span></div>
-        <div class="pub-venue">NeurIPS 2024</div>
-        <div class="pub-desc">A meta-evaluation benchmark that scores text-to-image faithfulness metrics by how well they rank progressively corrupted image sets.</div>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2404.04251" target="_blank" rel="noopener" class="pub-link">Paper</a>
-          <a href="https://t2iscorescore.github.io/" target="_blank" rel="noopener" class="pub-link">Project Page</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="pub-item has-thumb">
       <a class="pub-thumb" href="https://arxiv.org/abs/2405.13019" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
         <img src="assets/img/project10.png" alt="Diagram of accelerated language generation" decoding="async">
       </a>
@@ -871,6 +884,29 @@ footer p {
   </div>
 </section>
 
+<!-- NOTES -->
+<section id="notes" class="reveal">
+  <div class="section-title">Notes</div>
+  <div class="news-list">
+    <div class="news-item">
+      <div class="news-date">Atlas</div>
+      <div class="news-text"><a href="video-generation-atlas.html"><strong>The Video Generation Atlas</strong></a>: how modern text-to-video models are built, from temporal-layer U-Nets to world models.</div>
+    </div>
+    <div class="news-item">
+      <div class="news-date">Atlas</div>
+      <div class="news-text"><a href="world-action-model-atlas.html"><strong>The World Action Model Atlas</strong></a>: what separates world action models from vision-language-action policies and plain world models.</div>
+    </div>
+    <div class="news-item">
+      <div class="news-date">Atlas</div>
+      <div class="news-text"><a href="vlm-architecture-atlas.html"><strong>The VLM Architecture Atlas</strong></a>: the design choices inside vision-language models, from LLaVA to early-fusion models that act.</div>
+    </div>
+    <div class="news-item">
+      <div class="news-date">Atlas</div>
+      <div class="news-text"><a href="visual-representation-atlas.html"><strong>The Visual Representation Atlas</strong></a>: how the training objective shapes what visual encoders learn, across images, video, and 4D geometry.</div>
+    </div>
+  </div>
+</section>
+
 <!-- NEWS -->
 <section id="news" class="reveal">
   <div class="section-title">News</div>
@@ -881,7 +917,7 @@ footer p {
     </div>
     <div class="news-item">
       <div class="news-date">Aug 2026</div>
-      <div class="news-text"><strong>New preprints</strong>: <a href="https://arenaa.github.io/ChartProbe-webpage/" target="_blank" rel="noopener">ChartProbe</a> and <a href="https://arenaa.github.io/prove/" target="_blank" rel="noopener">PROVE</a>, training-free prompt recovery using verifiable visual evidence.</div>
+      <div class="news-text"><strong>New preprints</strong>: <a href="https://arenaa.github.io/ChartProbe-webpage/" target="_blank" rel="noopener">ChartProbe</a> and <a href="https://arenaa.github.io/prove/" target="_blank" rel="noopener">PROVE</a>, training-free prompt discovery from visual evidence.</div>
     </div>
     <div class="news-item">
       <div class="news-date">May 2026</div>
