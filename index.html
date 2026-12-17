@@ -301,6 +301,15 @@ section { margin-top: 4.5rem; }
   content: ""; flex: 1; height: 1px;
   background: var(--line);
 }
+.subsection-title {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 2.4rem 0 1.2rem;
+}
 
 /* SIGNATURE: diagnostic ladder */
 .ladder-intro {
@@ -445,6 +454,7 @@ section { margin-top: 4.5rem; }
 .venue-tag.iclr    { background: #0B5345; color: #B8E6D9; }
 .venue-tag.kdd     { background: #7A3010; color: #F5C5A8; }
 .venue-tag.semeval { background: #4A3570; color: #CFC0F0; }
+.venue-tag.aaai    { background: #5C2D2D; color: #F0C8C8; }
 .venue-tag.arxiv   { background: var(--surface-2); color: var(--ink-muted); border: 1px solid var(--line); }
 .venue-tag.paper   { background: #0f4f5c; color: #b7e4ea; }
 .venue-tag.review  { background: var(--surface-2); color: var(--ink-muted); border: 1px solid var(--line); }
@@ -734,26 +744,6 @@ footer p {
   <div class="pub-list">
 
     <div class="pub-item has-thumb">
-      <a class="pub-thumb" href="https://t2iscorescore.github.io/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="assets/img/project9.png" alt="T2IScoreScore example images ordered by faithfulness" decoding="async">
-      </a>
-      <div class="pub-body">
-        <div class="pub-header">
-          <span class="venue-tag neurips">NeurIPS 2024</span>
-          <span class="spotlight-tag">Spotlight, top 5%</span>
-        </div>
-        <div class="pub-title"><a href="https://arxiv.org/abs/2404.04251" target="_blank" rel="noopener">Who Evaluates the Evaluations? Objectively Scoring Text-to-Image Prompt Coherence Metrics with T2IScoreScore (TS2)</a></div>
-        <div class="pub-authors">Michael Saxon*, Fatima Jahara*, <strong>Mahsa Khoshnoodi</strong>*, Yujie Lu, Aditya Sharma, William Yang Wang<span class="equal-contrib">* Equal contribution (co-first authors)</span></div>
-        <div class="pub-venue">NeurIPS 2024</div>
-        <div class="pub-desc">A meta-evaluation benchmark that scores text-to-image faithfulness metrics by how well they rank progressively corrupted image sets.</div>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2404.04251" target="_blank" rel="noopener" class="pub-link">Paper</a>
-          <a href="https://t2iscorescore.github.io/" target="_blank" rel="noopener" class="pub-link">Project Page</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="pub-item has-thumb">
       <a class="pub-thumb" href="https://arenaa.github.io/RepProbe-webpage/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
         <img src="assets/img/RepProbe.jpg" alt="RepProbe teaser" decoding="async">
       </a>
@@ -811,24 +801,6 @@ footer p {
     </div>
 
     <div class="pub-item has-thumb">
-      <a class="pub-thumb" href="https://openreview.net/pdf?id=1MfgN2Yi7m" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="assets/img/Face.png" alt="FaceBench diagnostic examples for identity judgment" decoding="async">
-      </a>
-      <div class="pub-body">
-        <div class="pub-header">
-          <span class="venue-tag cvpr">CVPR-VisCon 2026</span>
-        </div>
-        <div class="pub-title"><a href="https://openreview.net/pdf?id=1MfgN2Yi7m" target="_blank" rel="noopener">Do VLMs Reason About Faces? Probing the Perception-Reasoning Gap in Identity Judgment</a></div>
-        <div class="pub-authors"><strong>Mahsa Khoshnoodi</strong>, Sarah Adel Bargal</div>
-        <div class="pub-venue">Third Workshop on Visual Concepts (VisCon), CVPR 2026</div>
-        <div class="pub-desc">A diagnostic benchmark that separates failures of facial perception from failures of reasoning over perceived attributes in identity judgment.</div>
-        <div class="pub-links">
-          <a href="https://openreview.net/pdf?id=1MfgN2Yi7m" target="_blank" rel="noopener" class="pub-link">Paper</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="pub-item has-thumb">
       <a class="pub-thumb" href="https://aclanthology.org/2026.semeval-1.342/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
         <img src="assets/img/semeval_diagram.png" alt="Emotion-aware multi-task model diagram" decoding="async">
       </a>
@@ -865,6 +837,26 @@ footer p {
     </div>
 
     <div class="pub-item has-thumb">
+      <a class="pub-thumb" href="https://t2iscorescore.github.io/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="assets/img/project9.png" alt="T2IScoreScore example images ordered by faithfulness" decoding="async">
+      </a>
+      <div class="pub-body">
+        <div class="pub-header">
+          <span class="venue-tag neurips">NeurIPS 2024</span>
+          <span class="spotlight-tag">Spotlight, top 5%</span>
+        </div>
+        <div class="pub-title"><a href="https://arxiv.org/abs/2404.04251" target="_blank" rel="noopener">Who Evaluates the Evaluations? Objectively Scoring Text-to-Image Prompt Coherence Metrics with T2IScoreScore (TS2)</a></div>
+        <div class="pub-authors">Michael Saxon*, Fatima Jahara*, <strong>Mahsa Khoshnoodi</strong>*, Yujie Lu, Aditya Sharma, William Yang Wang<span class="equal-contrib">* Equal contribution (co-first authors)</span></div>
+        <div class="pub-venue">NeurIPS 2024</div>
+        <div class="pub-desc">A meta-evaluation benchmark that scores text-to-image faithfulness metrics by how well they rank progressively corrupted image sets.</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2404.04251" target="_blank" rel="noopener" class="pub-link">Paper</a>
+          <a href="https://t2iscorescore.github.io/" target="_blank" rel="noopener" class="pub-link">Project Page</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item has-thumb">
       <a class="pub-thumb" href="https://arxiv.org/abs/2405.13019" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
         <img src="assets/img/project10.png" alt="Diagram of accelerated language generation" decoding="async">
       </a>
@@ -878,6 +870,48 @@ footer p {
         <div class="pub-desc">A survey of speculative decoding, early exiting, and non-autoregressive methods for faster LLM inference.</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2405.13019" target="_blank" rel="noopener" class="pub-link">Paper</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="subsection-title">Workshop papers</div>
+  <div class="pub-list">
+
+    <div class="pub-item has-thumb">
+      <a class="pub-thumb" href="https://openreview.net/forum?id=qwJYopLoWX" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="assets/img/memory_lifecycle_teaser.svg" alt="Symbolic memory lifecycle teaser for retraction in self-improving agents" decoding="async">
+      </a>
+      <div class="pub-body">
+        <div class="pub-header">
+          <span class="venue-tag aaai">NeSy-FM @ AAAI 2027</span>
+        </div>
+        <div class="pub-title"><a href="https://openreview.net/forum?id=qwJYopLoWX" target="_blank" rel="noopener">Symbolic Memory for Retraction in Continual Learning of Self-Improving Agent Systems</a></div>
+        <div class="pub-authors">Devichand Budagam, <strong>Mahsa Khoshnoodi</strong>, Shreya Shri Devarajan, Vinija Jain, Aman Chadha</div>
+        <div class="pub-venue">NeSy-FM Workshop @ AAAI 2027</div>
+        <div class="pub-desc">Proposes retraction as an essential property of continual learning in self-improving agents, using explicit symbolic memory to revoke invalid facts and their copies across memories, agents, and removable weight updates.</div>
+        <div class="pub-links">
+          <a href="https://openreview.net/forum?id=qwJYopLoWX" target="_blank" rel="noopener" class="pub-link">Paper</a>
+          <a href="https://openreview.net/pdf?id=qwJYopLoWX" target="_blank" rel="noopener" class="pub-link">PDF</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-item has-thumb">
+      <a class="pub-thumb" href="https://openreview.net/pdf?id=1MfgN2Yi7m" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <img src="assets/img/Face.png" alt="FaceBench diagnostic examples for identity judgment" decoding="async">
+      </a>
+      <div class="pub-body">
+        <div class="pub-header">
+          <span class="venue-tag cvpr">VisCon @ CVPR 2026</span>
+        </div>
+        <div class="pub-title"><a href="https://openreview.net/pdf?id=1MfgN2Yi7m" target="_blank" rel="noopener">Do VLMs Reason About Faces? Probing the Perception-Reasoning Gap in Identity Judgment</a></div>
+        <div class="pub-authors"><strong>Mahsa Khoshnoodi</strong>, Sarah Adel Bargal</div>
+        <div class="pub-venue">VisCon Workshop @ CVPR 2026</div>
+        <div class="pub-desc">A diagnostic benchmark that separates failures of facial perception from failures of reasoning over perceived attributes in identity judgment.</div>
+        <div class="pub-links">
+          <a href="https://openreview.net/pdf?id=1MfgN2Yi7m" target="_blank" rel="noopener" class="pub-link">Paper</a>
         </div>
       </div>
     </div>
@@ -917,12 +951,16 @@ footer p {
       <div class="news-text"><strong>Paper accepted</strong> at ICLR 2027: <a href="https://arenaa.github.io/RepProbe-webpage/" target="_blank" rel="noopener">RepProbe</a>, showing video LLMs encode repetition counts they fail to report.</div>
     </div>
     <div class="news-item">
+      <div class="news-date">Dec 2026</div>
+      <div class="news-text"><strong>Paper accepted</strong> at the NeSy-FM Workshop @ AAAI 2027: <a href="https://openreview.net/forum?id=qwJYopLoWX" target="_blank" rel="noopener">Symbolic Memory for Retraction in Continual Learning of Self-Improving Agent Systems</a>.</div>
+    </div>
+    <div class="news-item">
       <div class="news-date">Aug 2026</div>
       <div class="news-text"><strong>New preprints</strong>: <a href="https://arenaa.github.io/ChartProbe-webpage/" target="_blank" rel="noopener">ChartProbe</a> and <a href="https://arenaa.github.io/prove/" target="_blank" rel="noopener">PROVE</a>, training-free prompt discovery from visual evidence.</div>
     </div>
     <div class="news-item">
       <div class="news-date">May 2026</div>
-      <div class="news-text"><strong>Paper accepted</strong> at CVPR 2026 VisCon Workshop: "Do VLMs Reason About Faces?"</div>
+      <div class="news-text"><strong>Paper accepted</strong> at the VisCon Workshop @ CVPR 2026: "Do VLMs Reason About Faces?"</div>
     </div>
     <div class="news-item">
       <div class="news-date">Apr 2026</div>
